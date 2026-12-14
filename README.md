@@ -76,6 +76,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | [0058-length-of-last-word](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0058-length-of-last-word/) | Easy |
 | [0076-minimum-window-substring](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0125-valid-palindrome](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0171-excel-sheet-column-number](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
@@ -85,6 +86,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0171-excel-sheet-column-number](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
