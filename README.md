@@ -82,6 +82,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | [0344-reverse-string](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0709-to-lower-case](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0709-to-lower-case/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Math
 | Problem Name | Difficulty |
