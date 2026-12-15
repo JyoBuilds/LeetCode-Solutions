@@ -22,6 +22,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | [0229-majority-element-ii](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0493-reverse-pairs](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0493-reverse-pairs/) | Hard |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,6 +39,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | [0347-top-k-frequent-elements](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -165,6 +167,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | [0003-longest-substring-without-repeating-characters](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
