@@ -18,6 +18,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | [0128-longest-consecutive-sequence](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0229-majority-element-ii](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -46,6 +47,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0493-reverse-pairs](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0493-reverse-pairs/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
@@ -166,6 +168,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0076-minimum-window-substring/) | Hard |
+| [0209-minimum-size-subarray-sum](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 ## Stack
@@ -182,4 +185,8 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | [0175-combine-two-tables](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0175-combine-two-tables/) | Easy |
 | [0181-employees-earning-more-than-their-managers](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0584-find-customer-referee](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0584-find-customer-referee/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 <!---LeetCode Topics End-->
