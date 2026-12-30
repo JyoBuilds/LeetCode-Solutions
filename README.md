@@ -72,6 +72,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0125-valid-palindrome](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0148-sort-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0344-reverse-string](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
 ## String
@@ -109,6 +110,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0148-sort-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
 | [0217-contains-duplicate](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0229-majority-element-ii](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
@@ -137,6 +139,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0148-sort-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0493-reverse-pairs](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0493-reverse-pairs/) | Hard |
 ## Binary Indexed Tree
@@ -150,6 +153,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0148-sort-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
 | [0493-reverse-pairs](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0493-reverse-pairs/) | Hard |
 ## Ordered Set
 | Problem Name | Difficulty |
@@ -200,5 +204,6 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0148-sort-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0328-odd-even-linked-list/) | Medium |
 <!---LeetCode Topics End-->
