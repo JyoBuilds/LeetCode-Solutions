@@ -197,4 +197,8 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0328-odd-even-linked-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0328-odd-even-linked-list/) | Medium |
 <!---LeetCode Topics End-->
