@@ -75,6 +75,7 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | [0148-sort-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0344-reverse-string](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -206,4 +207,5 @@ My LeetCode solutions using C++ for DSA and placement preparation.
 | ------- | ------- |
 | [0148-sort-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/0328-odd-even-linked-list/) | Medium |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/JyoBuilds/LeetCode-Solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 <!---LeetCode Topics End-->
